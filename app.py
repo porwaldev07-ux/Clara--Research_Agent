@@ -360,4 +360,3 @@ if prompt:
         st.markdown(final_answer)
 
     st.session_state.messages.append({"role": "assistant", "content": final_answer})
-    st.rerun()
